@@ -6,6 +6,7 @@ Welcome to the junos_automation_with_nornir wiki!
 [Nornir configuration file](Nornir-configuration-file)  
 [Nornir inventory](Nornir-inventory)    
 [Filtering the inventory](Filtering-the-inventory)  
+[Nornir tasks](Nornir-tasks)  
 
 
 
