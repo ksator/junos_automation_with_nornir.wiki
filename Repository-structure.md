@@ -9,4 +9,9 @@ It has three files:
 The template are in the [templates](https://github.com/ksator/junos_automation_with_nornir/blob/master/templates/) directory.  
 - The template to generate Junos configuration files is [config.j2](https://github.com/ksator/junos_automation_with_nornir/blob/master/templates/junos/config.j2)
 
+Run these commands to clone this repository: 
+```
+$ git clone https://github.com/ksator/junos_automation_with_nornir.git
+$ cd junos_automation_with_nornir
+```
 
