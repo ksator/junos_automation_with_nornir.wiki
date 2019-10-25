@@ -1,3 +1,5 @@
+Gather information from network devices using napalm_get
+
 ## facts
 
 This Nornir script uses Napalm to get facts from spines. It then parses the facts collected and print the os version running on the spines.     
