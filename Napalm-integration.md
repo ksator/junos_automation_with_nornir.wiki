@@ -949,4 +949,53 @@ BGP is not running
 jcluser@vMX-addr-0> exit
 ```
 
-## [configure_the_network.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/configure_the_network.py)  
+## [configure_the_network.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/configure_the_network.py)
+
+```
+```
+```
+$ ssh 100.123.1.0
+Password:
+Last login: Fri Oct 25 18:47:40 2019 from 100.123.35.0
+--- JUNOS 18.2R1.9 Kernel 64-bit  JNPR-11.0-20180614.6c3f819_buil
+jcluser@vMX-addr-0> show system commit
+0   2019-10-25 18:55:54 UTC by jcluser via netconf
+1   2019-10-25 18:48:28 UTC by jcluser via cli
+
+jcluser@vMX-addr-0> show bgp summary
+Groups: 1 Peers: 4 Down peers: 0
+Table          Tot Paths  Act Paths Suppressed    History Damp State    Pending
+inet.0
+                      44          8          0          0          0          0
+Peer                     AS      InPkt     OutPkt    OutQ   Flaps Last Up/Dwn State|#Active/Received/Accepted/Damped...
+192.168.1.1             104         31         32       0       0       12:12 2/11/11/0            0/0/0/0
+192.168.1.3             105         35         35       0       0       12:08 2/11/11/0            0/0/0/0
+192.168.1.5             106         35         34       0       0       12:04 2/11/11/0            0/0/0/0
+192.168.1.7             107         35         34       0       0       12:00 2/11/11/0            0/0/0/0
+
+jcluser@vMX-addr-0> show configuration protocols bgp | compare rollback 1
+[edit protocols bgp]
++ group underlay {
++     type external;
++     import bgp-in;
++     export bgp-out;
++     local-as 101;
++     multipath {
++         multiple-as;
++     }
++     neighbor 192.168.1.1 {
++         peer-as 104;
++     }
++     neighbor 192.168.1.3 {
++         peer-as 105;
++     }
++     neighbor 192.168.1.5 {
++         peer-as 106;
++     }
++     neighbor 192.168.1.7 {
++         peer-as 107;
++     }
++ }
+
+jcluser@vMX-addr-0> exit
+```  
