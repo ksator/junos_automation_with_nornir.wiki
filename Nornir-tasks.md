@@ -1,4 +1,4 @@
-## basic demo 1 
+## basic example   
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
@@ -27,7 +27,7 @@ AggregatedResult (get_inventory): {'ubuntu1': MultiResult: [Result: "get_invento
 $
 ```
 
-## basic demo 2
+## execute a task against one ubuntu host 
 
 ```
 $ python
@@ -63,7 +63,7 @@ rtt min/avg/max/mdev = 2.879/10.786/26.496/11.108 ms
 >>> $
 ```
 
-## basic demo 3
+## execute a task against all ubuntu hosts 
 
 ```
 $ python
