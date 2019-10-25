@@ -221,7 +221,7 @@ dict_keys(['facts'])
 ```
 ## [getters.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/getters.py)  
 
-This Nornir script uses Napalm to get facts and interfaces and get_bgp_config from a network device   
+This Nornir script uses Napalm to get deta from a network device (facts, interfaces details, bgp configuration) 
 ```
 $ python getters.py
 napalm_get**********************************************************************
