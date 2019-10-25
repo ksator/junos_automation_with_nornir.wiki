@@ -1,3 +1,5 @@
+you can run commands on remote devices using napalm_cli  
+
 ## [collect_cli.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/collect_cli.py)  
 
 This Nornir script uses Napalm to collect show commands on Junos devices
