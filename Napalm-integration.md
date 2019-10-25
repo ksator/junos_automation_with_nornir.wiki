@@ -1,4 +1,4 @@
-## Get facts and parse the output  
+## Get facts, print the output, and parse the output  
 
 ### Get facts
 ```
@@ -19,6 +19,9 @@ dict_keys(['ubuntu1', 'ubuntu2', 'vMX1', 'vMX2', 'vMX3', 'vMX4', 'vMX5', 'vMX6',
 dict_keys(['vMX1', 'vMX2', 'vMX3'])
 >>>
 >>> result = paris_spines.run(task=networking.napalm_get, getters=["facts"])
+```
+### print the output
+```
 >>> print_result(result)
 napalm_get**********************************************************************
 * vMX1 ** changed : False ******************************************************
