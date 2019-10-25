@@ -204,3 +204,37 @@ dict_keys(['facts'])
 >>>
 
 ```
+## [validate_os_version.py](validate_os_version.py)
+
+```
+v$ python ./validate_os_version.py
+********device vMX1 ********
+expected version is 18.2R1.9
+actual version is 18.2R1.9
+the expected version is equal to the actual version
+********device vMX2 ********
+expected version is 18.2R1.9
+actual version is 18.2R1.9
+the expected version is equal to the actual version
+********device vMX3 ********
+expected version is 18.2R1.9
+actual version is 18.2R1.9
+the expected version is equal to the actual version
+********device vMX4 ********
+expected version is 18.2R1.9
+actual version is 18.2R1.9
+the expected version is equal to the actual version
+********device vMX5 ********
+expected version is 18.2R1.9
+actual version is 18.2R1.9
+the expected version is equal to the actual version
+********device vMX6 ********
+expected version is 18.2R1.9
+actual version is 18.2R1.9
+the expected version is equal to the actual version
+********device vMX7 ********
+expected version is 18.2R1.9
+actual version is 18.2R1.9
+the expected version is equal to the actual version
+
+```
