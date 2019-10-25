@@ -26,3 +26,40 @@ AggregatedResult (get_inventory): {'ubuntu1': MultiResult: [Result: "get_invento
 >>> exit()
 $
 ```
+##
+```
+$ python
+Python 3.6.8 (default, Oct  9 2019, 14:04:01)
+[GCC 5.4.0 20160609] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from nornir import InitNornir
+>>> from nornir.plugins.tasks import commands
+>>> from nornir.plugins.functions.text import print_result
+>>>
+>>> nr = InitNornir(config_file="config.yaml")
+>>>
+>>> paris_servers = nr.filter(site="paris", type="server")
+>>>
+>>> result = paris_servers.run(task=commands.remote_command, command="lsb_release -a")
+>>> 
+>>> print_result(result, vars=["stdout"])
+remote_command******************************************************************
+* ubuntu1 ** changed : False ***************************************************
+vvvv remote_command ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv INFO
+Distributor ID: Ubuntu
+Description:    Ubuntu 16.04.3 LTS
+Release:        16.04
+Codename:       xenial
+
+^^^^ END remote_command ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+* ubuntu2 ** changed : False ***************************************************
+vvvv remote_command ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv INFO
+Distributor ID: Ubuntu
+Description:    Ubuntu 16.04.6 LTS
+Release:        16.04
+Codename:       xenial
+
+^^^^ END remote_command ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>>>
+
+```
