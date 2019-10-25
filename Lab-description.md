@@ -1,5 +1,5 @@
 ## Building blocks   
-- Junos devices (VMX) in a spines and leaves topology  
+- Junos devices (VMX) connected in a spines and leaves topology  
 - Ubuntu VM (16.04)
 
 ## Management IP addresses 
