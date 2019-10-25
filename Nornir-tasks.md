@@ -1,4 +1,4 @@
-## Hello world demo  
+## basic demo 1 
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
@@ -26,7 +26,7 @@ AggregatedResult (get_inventory): {'ubuntu1': MultiResult: [Result: "get_invento
 >>> exit()
 $
 ```
-##
+## basic demo 2
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
