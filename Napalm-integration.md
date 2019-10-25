@@ -741,7 +741,9 @@ cli
 
 7 directories, 14 files
 ```
-## 
+## [configuration_dry_run.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/configuration_dry_run.py)  
+
+This Nornir script generate a config file for a device and load this configuration on this device in a dry_run (so the device configuration is not applied)   
 
 ```
 $ python ./configuration_dry_run.py
@@ -947,3 +949,5 @@ BGP is not running
 
 jcluser@vMX-addr-0> exit
 ```
+
+## [configure_the_network.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/configure_the_network.py)  
