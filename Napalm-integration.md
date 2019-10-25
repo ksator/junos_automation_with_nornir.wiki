@@ -190,6 +190,7 @@ False
 >>> result['vMX1'][0].failed
 False
 >>> result['vMX1'][0].diff
+>>> ''
 ```
 ### parse the facts   
 ```
