@@ -746,7 +746,7 @@ cli
 ```
 ## [configuration_dry_run.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/configuration_dry_run.py)  
 
-This Nornir script generate a config file for a device and load this configuration on this device in a dry_run (so the device configuration is not applied)   
+This Nornir script generate a configuration file for a device, and test this configuration file on this device (load in dry_run, so the device configuration is not applied)   
 
 ```
 $ python ./configuration_dry_run.py
