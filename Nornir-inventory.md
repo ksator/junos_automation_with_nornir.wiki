@@ -1,8 +1,4 @@
-The Nornir inventory directory is [inventory](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory). 
-It has three files: 
-- [hosts](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory/hosts.yaml)
-- [groups](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory/groups.yaml)
-- [defaults](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory/defaults.yaml)   
+The Nornir inventory directory is [inventory](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory). It has three files: [hosts](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory/hosts.yaml), [groups](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory/groups.yaml), [defaults](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory/defaults.yaml)   
 
 ```
 >>> from nornir import InitNornir
