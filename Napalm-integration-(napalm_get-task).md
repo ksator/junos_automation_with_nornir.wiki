@@ -675,6 +675,45 @@ actual version is 18.2R1.9
 the expected version is equal to the actual version
 ```
 
+## [validate_bgp_sessions_state.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/validate_bgp_sessions_state.py)  
+
+This Nornir script validates the state of bgp sessions (they should be Established)
+
+```
+$ python ./validate_bgp_sessions_state.py
+****** vMX1 *******
+BGP session with 192.168.1.1 is Established
+BGP session with 192.168.1.3 is Established
+BGP session with 192.168.1.5 is Established
+BGP session with 192.168.1.7 is Established
+****** vMX2 *******
+BGP session with 192.168.2.1 is Established
+BGP session with 192.168.2.3 is Established
+BGP session with 192.168.2.5 is Established
+BGP session with 192.168.2.7 is Established
+****** vMX3 *******
+BGP session with 192.168.3.1 is Established
+BGP session with 192.168.3.3 is Established
+BGP session with 192.168.3.5 is Established
+BGP session with 192.168.3.7 is Established
+****** vMX4 *******
+BGP session with 192.168.1.0 is Established
+BGP session with 192.168.2.0 is Established
+BGP session with 192.168.3.0 is Established
+****** vMX5 *******
+BGP session with 192.168.1.2 is Established
+BGP session with 192.168.2.2 is Established
+BGP session with 192.168.3.2 is Established
+****** vMX6 *******
+BGP session with 192.168.1.4 is Established
+BGP session with 192.168.2.4 is Established
+BGP session with 192.168.3.4 is Established
+****** vMX7 *******
+BGP session with 192.168.1.6 is Established
+BGP session with 192.168.2.6 is Established
+BGP session with 192.168.3.6 is Established
+```
+
 ## [collect_configuration.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/collect_configuration.py)  
 
 This Nornir script uses Napalm to collect on Junos devices the running configuration and the candidate configuration 
