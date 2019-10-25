@@ -216,8 +216,6 @@ dict_keys(['facts'])
 18.2R1.9
 >>>
 >>> exit() 
-$
-
 ```
 ## [getters.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/getters.py)  
 
@@ -638,7 +636,6 @@ vvvv napalm_get ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
                             'mtu': 0,
                             'speed': -1}}}
 ^^^^ END napalm_get ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-$ 
 ```
 
 
@@ -676,7 +673,6 @@ the expected version is equal to the actual version
 expected version is 18.2R1.9
 actual version is 18.2R1.9
 the expected version is equal to the actual version
-$ 
 ```
 
 ## [collect_configuration.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/collect_configuration.py)  
