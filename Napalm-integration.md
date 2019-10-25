@@ -176,7 +176,7 @@ vvvv napalm_get ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 >>>
 >>>
 ```
-### parse the facts   
+### analyse the task result
 ```
 >>>
 >>> result.keys()
@@ -190,7 +190,9 @@ False
 >>> result['vMX1'][0].failed
 False
 >>> result['vMX1'][0].diff
-''
+```
+### parse the facts   
+```
 >>> result['vMX1'][0].result.keys()
 dict_keys(['facts'])
 >>> result['vMX1'][0].result
