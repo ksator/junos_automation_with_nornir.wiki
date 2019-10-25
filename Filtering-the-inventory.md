@@ -18,6 +18,8 @@ dict_keys(['ubuntu1', 'ubuntu2', 'vMX1', 'vMX2', 'vMX3', 'vMX4', 'vMX5', 'vMX6',
 ```
 >>> nr.filter(local_asn=102).inventory.hosts.keys()
 dict_keys(['vMX2'])
+```
+```
 >>> nr.filter(site="paris").inventory.hosts.keys()
 dict_keys(['ubuntu1', 'ubuntu2', 'vMX1', 'vMX2', 'vMX3', 'vMX4', 'vMX5', 'vMX6', 'vMX7'])
 >>>
@@ -25,6 +27,8 @@ dict_keys(['ubuntu1', 'ubuntu2', 'vMX1', 'vMX2', 'vMX3', 'vMX4', 'vMX5', 'vMX6',
 ```
 >>> nr.filter(site="paris", role="spine").inventory.hosts.keys()
 dict_keys(['vMX1', 'vMX2', 'vMX3'])
+```
+```
 >>> nr.filter(site="paris").filter(role="leaf").inventory.hosts.keys()
 dict_keys(['vMX4', 'vMX5', 'vMX6', 'vMX7'])
 >>>
@@ -84,4 +88,7 @@ dict_keys(['vMX1', 'vMX2', 'vMX3', 'vMX4', 'vMX5', 'vMX6', 'vMX7'])
 >>> print(some_devices.inventory.hosts.keys())
 dict_keys(['vMX1', 'vMX2', 'vMX3', 'vMX4', 'vMX5', 'vMX6', 'vMX7'])
 >>>
+```
+>>> exit() 
+$
 ```
