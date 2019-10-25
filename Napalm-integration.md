@@ -1,5 +1,7 @@
 ## facts
 
+This Nornir script uses Napalm to get facts from spines. It then parses the facts collected to print the os version running on the spines.     
+
 ### Get the facts
 ```
 $ python
