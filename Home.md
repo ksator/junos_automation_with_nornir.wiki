@@ -7,7 +7,7 @@ Welcome to the junos_automation_with_nornir wiki!
 [Nornir inventory](Nornir-inventory)    
 [Filtering the inventory](Filtering-the-inventory)  
 [Nornir tasks](Nornir-tasks)  
-[Napalm integration (napalm_get-task)](Napalm-integration-(napalm_get-task))  
+[Napalm integration (napalm_get task)](Napalm-integration-(napalm_get-task))  
 
 
 
