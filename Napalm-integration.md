@@ -1,4 +1,4 @@
-## Get facts, print the output, and parse the output  
+## facts
 
 ### Get facts
 ```
@@ -20,7 +20,7 @@ dict_keys(['vMX1', 'vMX2', 'vMX3'])
 >>>
 >>> result = paris_spines.run(task=networking.napalm_get, getters=["facts"])
 ```
-### print the output
+### print the facts
 ```
 >>> print_result(result)
 napalm_get**********************************************************************
@@ -174,7 +174,7 @@ vvvv napalm_get ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 >>>
 >>>
 ```
-### parse the output  
+### parse the facts   
 ```
 >>>
 >>> result.keys()
