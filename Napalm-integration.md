@@ -1,6 +1,6 @@
 ## facts
 
-### Get facts
+### Get the facts
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
