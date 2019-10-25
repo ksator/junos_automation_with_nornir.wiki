@@ -1,3 +1,4 @@
+Loads configuration into a network devices using napalm_configure  
 
 ## [configuration_dry_run.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/configuration_dry_run.py)  
 
