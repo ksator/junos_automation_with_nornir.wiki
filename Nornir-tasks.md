@@ -64,3 +64,78 @@ Codename:       xenial
 ^^^^ END remote_command ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >>>
 ```
+
+## 
+```
+$ python ./execute_tasks_against_ubuntu.py
+check_ubuntu********************************************************************
+* ubuntu1 ** changed : False ***************************************************
+vvvv check_ubuntu ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv INFO
+---- Ubuntu release ** changed : False ----------------------------------------- INFO
+Distributor ID: Ubuntu
+Description:    Ubuntu 16.04.3 LTS
+Release:        16.04
+Codename:       xenial
+
+---- Available disk ** changed : False ----------------------------------------- INFO
+Filesystem      Size  Used Avail Use% Mounted on
+udev            2.0G     0  2.0G   0% /dev
+tmpfs           396M   16M  380M   4% /run
+/dev/sda1        55G   22G   31G  42% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs           2.0G     0  2.0G   0% /sys/fs/cgroup
+tmpfs           396M     0  396M   0% /run/user/1000
+
+---- Available memory ** changed : False --------------------------------------- INFO
+              total        used        free      shared  buff/cache   available
+Mem:           3951         197        1999           2        1754        3431
+Swap:          4093          68        4025
+
+---- Ping google public ipv4 dns ** changed : False ---------------------------- INFO
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=55 time=76.3 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=55 time=154 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=55 time=2.70 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 2.708/77.943/154.737/62.075 ms
+
+^^^^ END check_ubuntu ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+* ubuntu2 ** changed : False ***************************************************
+vvvv check_ubuntu ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv INFO
+---- Ubuntu release ** changed : False ----------------------------------------- INFO
+Distributor ID: Ubuntu
+Description:    Ubuntu 16.04.6 LTS
+Release:        16.04
+Codename:       xenial
+
+---- Available disk ** changed : False ----------------------------------------- INFO
+Filesystem      Size  Used Avail Use% Mounted on
+udev            2.0G     0  2.0G   0% /dev
+tmpfs           396M   16M  380M   4% /run
+/dev/sda1        55G  7.3G   45G  14% /
+tmpfs           2.0G   28K  2.0G   1% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs           2.0G     0  2.0G   0% /sys/fs/cgroup
+tmpfs           396M     0  396M   0% /run/user/1000
+
+---- Available memory ** changed : False --------------------------------------- INFO
+              total        used        free      shared  buff/cache   available
+Mem:           3951         746         540          15        2664        2873
+Swap:          4093           0        4093
+
+---- Ping google public ipv4 dns ** changed : False ---------------------------- INFO
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=55 time=57.5 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=55 time=135 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=55 time=2.69 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 2.695/65.343/135.797/54.618 ms
+
+^^^^ END check_ubuntu ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+```
