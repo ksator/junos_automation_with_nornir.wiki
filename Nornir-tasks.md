@@ -26,7 +26,45 @@ AggregatedResult (get_inventory): {'ubuntu1': MultiResult: [Result: "get_invento
 >>> exit()
 $
 ```
+
 ## basic demo 2
+
+```
+$ python
+Python 3.6.8 (default, Oct  9 2019, 14:04:01)
+[GCC 5.4.0 20160609] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from nornir import InitNornir
+>>> from nornir.plugins.tasks import commands
+>>> from nornir.plugins.functions.text import print_result
+>>>
+>>> nr = InitNornir(config_file="config.yaml")
+>>> server = nr.filter(name="ubuntu1")
+>>> server.inventory.hosts
+{'ubuntu1': Host: ubuntu1}
+>>> 
+>>> result = server.run(task=commands.remote_command, command="ping 8.8.8.8 -c 3")
+>>> print_result(result, vars=["stdout"])
+remote_command******************************************************************
+* ubuntu1 ** changed : False ***************************************************
+vvvv remote_command ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv INFO
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=55 time=2.98 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=55 time=2.87 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=55 time=26.4 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 2.879/10.786/26.496/11.108 ms
+
+^^^^ END remote_command ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>>>
+>>> exit()
+>>> $
+```
+
+## basic demo 3
+
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
