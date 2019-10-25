@@ -207,7 +207,7 @@ dict_keys(['facts'])
 ## [validate_os_version.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/validate_os_version.py)
 
 ```
-v$ python ./validate_os_version.py
+$ python ./validate_os_version.py
 ********device vMX1 ********
 expected version is 18.2R1.9
 actual version is 18.2R1.9
@@ -236,5 +236,4 @@ the expected version is equal to the actual version
 expected version is 18.2R1.9
 actual version is 18.2R1.9
 the expected version is equal to the actual version
-
 ```
