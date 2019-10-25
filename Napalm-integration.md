@@ -166,4 +166,40 @@ vvvv napalm_get ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
              'vendor': 'Juniper'}}
 ^^^^ END napalm_get ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >>>
+>>>
+>>>
+>>> result.keys()
+dict_keys(['vMX1', 'vMX2', 'vMX3'])
+>>> result['vMX1']
+MultiResult: [Result: "napalm_get"]
+>>> result['vMX1'][0]
+Result: "napalm_get"
+>>> result['vMX1'][0].changed
+False
+>>> result['vMX1'][0].failed
+False
+>>> result['vMX1'][0].diff
+''
+>>> result['vMX1'][0].result.keys()
+dict_keys(['facts'])
+>>> result['vMX1'][0].result
+{'facts': {'vendor': 'Juniper', 'model': 'VMX', 'serial_number': 'VM5DAED141F9', 'os_version': '18.2R1.9', 'hostname': 'vMX-addr-0', 'fqdn': 'vMX-addr-0', 'uptime': 273273, 'interface_list': ['ge-0/0/0', 'lc-0/0/0', 'pfe-0/0/0', 'pfh-0/0/0', 'ge-0/0/1', 'ge-0/0/2', 'ge-0/0/3', 'ge-0/0/4', 'ge-0/0/5', 'ge-0/0/6', 'ge-0/0/7', 'cbp0', 'demux0', 'dsc', 'em1', 'esi', 'fti0', 'fti1', 'fti2', 'fti3', 'fti4', 'fti5', 'fti6', 'fti7', 'fxp0', 'gre', 'ipip', 'irb', 'jsrv', 'lo0', 'lsi', 'mtun', 'pimd', 'pime', 'pip0', 'pp0', 'rbeb', 'tap', 'vtep']}}
+>>> result['vMX1'][0].result["facts"]["os_version"]
+'18.2R1.9'
+>>>
+>>> for item in result.keys():
+...   print (result[item][0].result["facts"]["os_version"])
+...
+18.2R1.9
+18.2R1.9
+18.2R1.9
+>>>
+>>> for item in paris_spines.inventory.hosts.keys():
+...   print (result[item][0].result["facts"]["os_version"])
+...
+18.2R1.9
+18.2R1.9
+18.2R1.9
+>>>
+
 ```
