@@ -1,7 +1,33 @@
 ## Building blocks   
-- Junos devices (VMX) connected in a spines and leaves topology  
-- Ubuntu VM (16.04)
+- Junos devices connected in a spines and leaves topology  
+- Ubuntu VM 
 
+### Ubuntu 
+
+```
+$ lsb_release -a
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 16.04.6 LTS
+Release:        16.04
+Codename:       xenial
+```
+### Junos 
+```
+jcluser@vMX-addr-1> show version | match Junos:
+Junos: 18.2R1.9
+```
+```
+jcluser@vMX-addr-1> show configuration system services netconf | display set
+set system services netconf ssh
+```
+```
+jcluser@vMX-addr-1> show system information
+Model: vmx
+Family: junos
+Junos: 18.2R1.9
+Hostname: vMX-addr-1
+```
 ## Management IP addresses 
 
 Here are the management ip addresses I am using in this repository
@@ -22,14 +48,3 @@ Here are the management ip addresses I am using in this repository
 
 ![topology.png](https://github.com/ksator/junos_automation_with_nornir/blob/master/resources/topology.png)  
 
-## About the ubuntu VM 
-
-The 2 VM run Ubuntu 16.04 
-```
-$ lsb_release -a
-No LSB modules are available.
-Distributor ID: Ubuntu
-Description:    Ubuntu 16.04.6 LTS
-Release:        16.04
-Codename:       xenial
-```
