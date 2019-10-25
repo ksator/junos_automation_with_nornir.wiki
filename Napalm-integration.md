@@ -1,4 +1,6 @@
 ## Get facts and parse the output  
+
+### Get facts
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
@@ -168,6 +170,9 @@ vvvv napalm_get ** changed : False vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 ^^^^ END napalm_get ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >>>
 >>>
+```
+### parse the output  
+```
 >>>
 >>> result.keys()
 dict_keys(['vMX1', 'vMX2', 'vMX3'])
@@ -202,6 +207,8 @@ dict_keys(['facts'])
 18.2R1.9
 18.2R1.9
 >>>
+>>> exit() 
+$
 
 ```
 ## [validate_os_version.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/validate_os_version.py)
