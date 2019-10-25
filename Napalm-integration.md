@@ -673,3 +673,36 @@ actual version is 18.2R1.9
 the expected version is equal to the actual version
 $ 
 ```
+
+## [collect_configuration.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/collect_configuration.py)  
+
+This Nornir script uses Napalm to collect on Junos devices the running configuration and the candidate configuration 
+
+```
+$ python ./collect_configuration.py
+$ tree backup/
+backup/
+├── vMX1
+│   ├── candidate_configuration.txt
+│   └── running_configuration.txt
+├── vMX2
+│   ├── candidate_configuration.txt
+│   └── running_configuration.txt
+├── vMX3
+│   ├── candidate_configuration.txt
+│   └── running_configuration.txt
+├── vMX4
+│   ├── candidate_configuration.txt
+│   └── running_configuration.txt
+├── vMX5
+│   ├── candidate_configuration.txt
+│   └── running_configuration.txt
+├── vMX6
+│   ├── candidate_configuration.txt
+│   └── running_configuration.txt
+└── vMX7
+    ├── candidate_configuration.txt
+    └── running_configuration.txt
+
+7 directories, 14 files
+```
