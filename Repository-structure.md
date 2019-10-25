@@ -1,3 +1,5 @@
+This repo has Nornir content for Junos automation.  
+
 The Nornir configuration file is [config.yaml](https://github.com/ksator/junos_automation_with_nornir/blob/master/config.yaml)  
 
 The Nornir inventory directory is [inventory](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory). 
