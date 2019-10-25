@@ -4,5 +4,7 @@ Welcome to the junos_automation_with_nornir wiki!
 [Lab description](Lab-description)  
 [Repository structure](Repository-structure)   
 [Nornir configuration file](Nornir-configuration-file)  
+[Nornir inventory](Nornir-inventory)    
+
 
 
