@@ -210,6 +210,11 @@ jcluser@vMX-addr-0> exit
 
 ## [configure_the_network.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/configure_the_network.py)
 
+This Nornir script generate a configuration file for each device, and load the configuration file on the devices  
+In the below output: 
+- the device vMX1 was not configured with its desired configuration before I ran this script (so the script changed its configuration)  
+- the devices vMX2 to vMX6 were already configured with their desired configuration before I ran this script (so the script did not change their configuration)  
+
 ```
 $ python ./configure_the_network.py
 **** Playbook to configure the network *****************************************
