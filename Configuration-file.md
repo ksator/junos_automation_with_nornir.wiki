@@ -1,5 +1,6 @@
-The Nornir configuration file is [config.yaml](https://github.com/ksator/junos_automation_with_nornir/config.yaml)  
-Let's test it  
+The Nornir configuration file is [config.yaml](https://github.com/ksator/junos_automation_with_nornir/blob/master/config.yaml)  
+  
+Let's test it:   
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
