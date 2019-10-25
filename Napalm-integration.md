@@ -204,7 +204,7 @@ dict_keys(['facts'])
 >>>
 
 ```
-## [validate_os_version.py](validate_os_version.py)
+## [validate_os_version.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/validate_os_version.py/validate_os_version.py)
 
 ```
 v$ python ./validate_os_version.py
