@@ -1,6 +1,6 @@
 You have differents ways to filter the Nornir inventory  
 
-## demo 1
+## example 1
   
 ```
 $ python
@@ -38,7 +38,7 @@ dict_keys(['vMX4', 'vMX5', 'vMX6', 'vMX7'])
 >>> exit() 
 $
 ```
-## demo 2
+## example 2
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
