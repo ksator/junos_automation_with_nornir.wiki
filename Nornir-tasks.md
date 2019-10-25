@@ -39,7 +39,9 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> nr = InitNornir(config_file="config.yaml")
 >>>
 >>> paris_servers = nr.filter(site="paris", type="server")
->>>
+>>> paris_servers.inventory.hosts.keys()
+dict_keys(['ubuntu1', 'ubuntu2'])
+>>> 
 >>> result = paris_servers.run(task=commands.remote_command, command="lsb_release -a")
 >>> 
 >>> print_result(result, vars=["stdout"])
@@ -61,5 +63,4 @@ Codename:       xenial
 
 ^^^^ END remote_command ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >>>
-
 ```
