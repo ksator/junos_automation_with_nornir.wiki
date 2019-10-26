@@ -1,3 +1,5 @@
+This repo has Nornir content for Junos automation.  
+
 [About Nornir](About-Nornir)  
 [Repository structure](Repository-structure)   
 [Lab description](Lab-description)  
