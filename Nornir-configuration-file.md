@@ -8,7 +8,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> from nornir import InitNornir
 >>> nr = InitNornir(config_file="config.yaml")
 >>> nr.config.core.num_workers
-100
+30
 >>> nr.config.inventory.options
 {'host_file': 'inventory/hosts.yaml', 'group_file': 'inventory/groups.yaml', 'defaults_file': 'inventory/defaults.yaml'}
 >>> exit()
