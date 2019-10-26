@@ -5,8 +5,10 @@ $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
 [GCC 5.4.0 20160609] on linux
 Type "help", "copyright", "credits" or "license" for more information.
+>>> 
 >>> from nornir import InitNornir
 >>> nr = InitNornir(config_file="config.yaml")
+>>> 
 >>> nr.config.core.num_workers
 30
 >>> nr.config.inventory.options
