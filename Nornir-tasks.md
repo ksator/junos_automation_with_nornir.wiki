@@ -4,13 +4,20 @@ $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
 [GCC 5.4.0 20160609] on linux
 Type "help", "copyright", "credits" or "license" for more information.
+>>> 
+```
+```
 >>> from nornir import InitNornir
 >>> nr = InitNornir(config_file="config.yaml")
 >>> 
+```
+```
 >>> def get_inventory(task):
 ...     print(f"{task.host.name} is a {task.host['type']} in the site {task.host['site']}")
 ...
->>> 
+>>>
+```
+```
 >>> nr.run(task=get_inventory)
 ubuntu1 is a server in the site paris
 ubuntu2 is a server in the site paris
@@ -24,7 +31,6 @@ vMX7 is a network_device in the site paris
 AggregatedResult (get_inventory): {'ubuntu1': MultiResult: [Result: "get_inventory"], 'ubuntu2': MultiResult: [Result: "get_inventory"], 'vMX1': MultiResult: [Result: "get_inventory"], 'vMX2': MultiResult: [Result: "get_inventory"], 'vMX3': MultiResult: [Result: "get_inventory"], 'vMX4': MultiResult: [Result: "get_inventory"], 'vMX5': MultiResult: [Result: "get_inventory"], 'vMX6': MultiResult: [Result: "get_inventory"], 'vMX7': MultiResult: [Result: "get_inventory"]}
 >>>
 >>> exit()
-$
 ```
 
 ## execute a task against one ubuntu host 
@@ -34,16 +40,24 @@ $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
 [GCC 5.4.0 20160609] on linux
 Type "help", "copyright", "credits" or "license" for more information.
+>>> 
+```
+```
 >>> from nornir import InitNornir
 >>> from nornir.plugins.tasks import commands
 >>> from nornir.plugins.functions.text import print_result
 >>>
+```
+```
 >>> nr = InitNornir(config_file="config.yaml")
 >>> server = nr.filter(name="ubuntu1")
 >>> server.inventory.hosts
 {'ubuntu1': Host: ubuntu1}
->>> 
+>>>
+```
+```
 >>> result = server.run(task=commands.remote_command, command="ping 8.8.8.8 -c 3")
+>>> 
 >>> print_result(result, vars=["stdout"])
 remote_command******************************************************************
 * ubuntu1 ** changed : False ***************************************************
@@ -60,7 +74,6 @@ rtt min/avg/max/mdev = 2.879/10.786/26.496/11.108 ms
 ^^^^ END remote_command ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 >>>
 >>> exit()
->>> $
 ```
 
 ## execute a task against all ubuntu hosts 
@@ -70,16 +83,22 @@ $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
 [GCC 5.4.0 20160609] on linux
 Type "help", "copyright", "credits" or "license" for more information.
+>>>
+```
+```
 >>> from nornir import InitNornir
 >>> from nornir.plugins.tasks import commands
 >>> from nornir.plugins.functions.text import print_result
 >>>
+```
+```
 >>> nr = InitNornir(config_file="config.yaml")
->>>
 >>> paris_servers = nr.filter(site="paris", type="server")
 >>> paris_servers.inventory.hosts.keys()
 dict_keys(['ubuntu1', 'ubuntu2'])
->>> 
+>>>
+```
+```
 >>> result = paris_servers.run(task=commands.remote_command, command="lsb_release -a")
 >>> 
 >>> print_result(result, vars=["stdout"])
@@ -105,7 +124,7 @@ Codename:       xenial
 
 ## [execute_tasks_against_ubuntu.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/execute_tasks_against_ubuntu.py)  
 
-This Nornir script exceute several tasks against the ubuntu hosts.  
+This Nornir script executes several tasks against the ubuntu hosts.  
 
 ```
 $ python ./execute_tasks_against_ubuntu.py
