@@ -15,6 +15,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 >>> print(nr.inventory.hosts)
 {'ubuntu1': Host: ubuntu1, 'ubuntu2': Host: ubuntu2, 'vMX1': Host: vMX1, 'vMX2': Host: vMX2, 'vMX3': Host: vMX3, 'vMX4': Host: vMX4, 'vMX5': Host: vMX5, 'vMX6': Host: vMX6, 'vMX7': Host: vMX7}
+>>>
 >>> print(nr.inventory.groups)
 {'network_device': Group: network_device, 'spine': Group: spine, 'leaf': Group: leaf, 'juniper': Group: juniper, 'common_settings': Group: common_settings}
 >>>
@@ -51,7 +52,7 @@ Host: vMX1
 
 ```
 >>> dev.keys()
-dict_keys(['type', 'site', 'local_asn', 'neighbors', 'role', 'snmp_community', 'grpc_port', 'name_servers'])
+dict_keys(['type', 'site', 'local_asn', 'neighbors', 'version', 'role', 'snmp_community', 'grpc_port', 'name_servers'])
 >>> dev['site']
 'paris'
 >>> dev['type']
@@ -61,15 +62,21 @@ dict_keys(['type', 'site', 'local_asn', 'neighbors', 'role', 'snmp_community', '
 >>> dev['local_asn']
 101
 >>>
+>>> dev['version']
+'18.2R1.9'
+>>>
 ```
 ```
 >>> dev.values()
-dict_values(['network_device', 'paris', 101, [{'interface': 'ge-0/0/0', 'interface_description': 'to leaf vMX4', 'asn': 104, 'peer_ip': '192.168.1.1', 'local_ip': '192.168.1.0'}, {'interface': 'ge-0/0/1', 'interface_description': 'to leaf vMX5', 'asn': 105, 'peer_ip': '192.168.1.3', 'local_ip': '192.168.1.2'}, {'interface': 'ge-0/0/2', 'interface_description': 'to leaf vMX6', 'asn': 106, 'peer_ip': '192.168.1.5', 'local_ip': '192.168.1.4'}, {'interface': 'ge-0/0/3', 'interface_description': 'to leaf vMX7', 'asn': 107, 'peer_ip': '192.168.1.7', 'local_ip': '192.168.1.6'}], 'spine', 'public', 32768, ['8.8.8.8', '8.8.8.4']])
+dict_values(['network_device', 'paris', 101, [{'interface': 'ge-0/0/0', 'interface_description': 'to leaf vMX4', 'asn': 104, 'peer_ip': '192.168.1.1', 'local_ip': '192.168.1.0'}, {'interface': 'ge-0/0/1', 'interface_description': 'to leaf vMX5', 'asn': 105, 'peer_ip': '192.168.1.3', 'local_ip': '192.168.1.2'}, {'interface': 'ge-0/0/2', 'interface_description': 'to leaf vMX6', 'asn': 106, 'peer_ip': '192.168.1.5', 'local_ip': '192.168.1.4'}, {'interface': 'ge-0/0/3', 'interface_description': 'to leaf vMX7', 'asn': 107, 'peer_ip': '192.168.1.7', 'local_ip': '192.168.1.6'}], '18.2R1.9', 'spine', 'public', 32768, ['8.8.8.8', '8.8.8.4']])
 >>> 
 ```
 ```
->>> nr.dict()['inventory']['hosts']['vMX7']['data']['local_asn']
-107
+>>> dev.data["local_asn"]
+101
+>>> nr.dict()['inventory']['hosts']['vMX1']['data']['local_asn']
+101
+
 ```
 ```
 >>> from pprint import pprint as pp
@@ -94,7 +101,7 @@ dict_values(['network_device', 'paris', 101, [{'interface': 'ge-0/0/0', 'interfa
                                               'port': None,
                                               'username': None},
                           'juniper': {'connection_options': {},
-                                      'data': {},
+                                      'data': {'version': '18.2R1.9'},
                                       'groups': [],
                                       'hostname': None,
                                       'password': None,
@@ -390,9 +397,10 @@ dict_values(['network_device', 'paris', 101, [{'interface': 'ge-0/0/0', 'interfa
                                   'groups': ['juniper',
                                              'leaf',
                                              'common_settings'],
-                                  'hostname': '100.123.1.5',
+                                  'hostname': '100.123.1.6',
                                   'password': None,
                                   'platform': None,
                                   'port': 830,
                                   'username': None}}}}
+>>>
 ```
