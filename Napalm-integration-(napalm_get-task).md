@@ -2,7 +2,8 @@ Gather information from network devices using napalm_get
 
 ## facts
 
-This Nornir script uses Napalm to get facts from spines. It then parses the facts collected and print the os version running on the spines.     
+This Nornir script uses Napalm to get facts from spines.  
+It then print the fact collected, parses the facts collected and print the os version running on the spines.      
 
 ### Get the facts
 ```
@@ -221,7 +222,7 @@ dict_keys(['facts'])
 ```
 ## [getters.py](https://github.com/ksator/junos_automation_with_nornir/blob/master/getters.py)  
 
-This Nornir script uses Napalm to get deta from a network device (facts, interfaces details, bgp configuration) 
+This Nornir script uses Napalm to get data from a network device (facts, interfaces details, bgp configuration) 
 ```
 $ python getters.py
 napalm_get**********************************************************************
@@ -773,6 +774,8 @@ This Nornir script uses Napalm to collect on Junos devices the running configura
 
 ```
 $ python ./collect_configuration.py
+```
+```
 $ tree backup/
 backup/
 ├── vMX1
