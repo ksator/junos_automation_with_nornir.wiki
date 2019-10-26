@@ -76,10 +76,43 @@ dict_values(['network_device', 'paris', 101, [{'interface': 'ge-0/0/0', 'interfa
 101
 >>> nr.dict()['inventory']['hosts']['vMX1']['data']['local_asn']
 101
-
 ```
 ```
 >>> from pprint import pprint as pp
+>>> pp(nr.dict()['inventory']['hosts']['vMX1'])
+{'connection_options': {},
+ 'data': {'local_asn': 101,
+          'neighbors': [{'asn': 104,
+                         'interface': 'ge-0/0/0',
+                         'interface_description': 'to leaf vMX4',
+                         'local_ip': '192.168.1.0',
+                         'peer_ip': '192.168.1.1'},
+                        {'asn': 105,
+                         'interface': 'ge-0/0/1',
+                         'interface_description': 'to leaf vMX5',
+                         'local_ip': '192.168.1.2',
+                         'peer_ip': '192.168.1.3'},
+                        {'asn': 106,
+                         'interface': 'ge-0/0/2',
+                         'interface_description': 'to leaf vMX6',
+                         'local_ip': '192.168.1.4',
+                         'peer_ip': '192.168.1.5'},
+                        {'asn': 107,
+                         'interface': 'ge-0/0/3',
+                         'interface_description': 'to leaf vMX7',
+                         'local_ip': '192.168.1.6',
+                         'peer_ip': '192.168.1.7'}],
+          'site': 'paris',
+          'type': 'network_device'},
+ 'groups': ['juniper', 'spine', 'common_settings'],
+ 'hostname': '100.123.1.0',
+ 'password': None,
+ 'platform': None,
+ 'port': 830,
+ 'username': None}
+>>>
+```
+```
 >>> pp(nr.dict())
 {'data': {'dry_run': False, 'failed_hosts': set()},
  'inventory': {'defaults': {'connection_options': {},
