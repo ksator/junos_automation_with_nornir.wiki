@@ -16,6 +16,10 @@ dict_keys(['ubuntu1', 'ubuntu2', 'vMX1', 'vMX2', 'vMX3', 'vMX4', 'vMX5', 'vMX6',
 >>> 
 ```
 ```
+>>> nr.filter(name="vMX1").inventory.hosts.keys()
+>>> dict_keys(['vMX1'])
+```
+```
 >>> nr.filter(local_asn=102).inventory.hosts.keys()
 dict_keys(['vMX2'])
 ```
