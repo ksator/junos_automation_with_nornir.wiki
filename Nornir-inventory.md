@@ -2,6 +2,13 @@ The Nornir inventory directory is [inventory](https://github.com/ksator/junos_au
 It has three files: [hosts](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory/hosts.yaml), [groups](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory/groups.yaml), [defaults](https://github.com/ksator/junos_automation_with_nornir/blob/master/inventory/defaults.yaml)   
 
 ```
+$ python
+Python 3.6.8 (default, Oct  9 2019, 14:04:01)
+[GCC 5.4.0 20160609] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 
+```
+```
 >>> from nornir import InitNornir
 >>> nr = InitNornir(config_file="config.yaml")
 ```
