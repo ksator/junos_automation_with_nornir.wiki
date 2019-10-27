@@ -118,11 +118,12 @@ Python 3.6.8
 run the command `deactivate` when you want to deactivate the python virtual environment
 
 ## Install Nornir
+
+Run this command in the `myvenv` python virtual environment
 ```
-$ source myvenv/bin/activate
 $ pip3 install nornir
 ```
-Verify Nornir is installed (together with Napalm, netmiko, junos-eznc, paramiko ....) 
+Verify Nornir is installed (together with Napalm, netmiko, junos-eznc, paramiko ....) in the `myvenv` python virtual environment
 ```
 $ pip3 list
 ```
