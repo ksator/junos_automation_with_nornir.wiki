@@ -123,8 +123,9 @@ Run this command in the `myvenv` python virtual environment
 ```
 $ pip3 install nornir
 ```
-Verify Nornir is installed (together with Napalm, netmiko, junos-eznc, paramiko ....) in the `myvenv` python virtual environment
+Verify Nornir is installed in the `myvenv` python virtual environment
 ```
 $ pip3 list
 ```
+Nornir also installed Napalm, netmiko, junos-eznc, paramiko ....
 
