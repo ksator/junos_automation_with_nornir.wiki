@@ -3,7 +3,7 @@ This repo has Nornir content for Junos automation.
 [About Nornir](About-Nornir)  
 [Repository structure](Repository-structure)   
 [Lab description](Lab-description)  
-[Install Nornir](Install-Nornir)  
+[Nornir installation](Nornir installation)  
 [Nornir configuration file](Nornir-configuration-file)  
 [Nornir inventory](Nornir-inventory)    
 [Filtering the inventory](Filtering-the-inventory)  
