@@ -1,6 +1,6 @@
 # Here's the steps to install Nornir 
 
-## I am using Ubuntu 16.04 
+## Ubuntu version 
 
 ```
 $ lsb_release -a
@@ -11,7 +11,7 @@ Release:        16.04
 Codename:       xenial
 ```  
 
-## pip
+## pip installation
 
 install pip 
 
@@ -53,7 +53,7 @@ $ python3.5 -V
 Python 3.5.2
 ```
 
-## python 3.6 
+## python 3.6 installation
 
 python 3.6 doesnt come with Ubuntu 16.04. 
 ```
@@ -64,7 +64,7 @@ you can NOT install python 3.6 using the below commands:
 $ sudo apt-get install python3.6
 ```
 
-Lets install python 3.6
+Lets install python 3.6 
   
 This is an optionnal step (to get a more robust programming environment setup): 
 ```
