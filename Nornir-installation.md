@@ -123,9 +123,22 @@ Run this command in the `myvenv` python virtual environment
 ```
 $ pip3 install nornir
 ```
-Verify Nornir is installed in the `myvenv` python virtual environment
+## Verify Nornir is installed 
+
+Run this command in the `myvenv` python virtual environment to verify Nornir is installed 
+
 ```
 $ pip3 list
 ```
 Nornir also installed Napalm, netmiko, junos-eznc, paramiko ....
 
+Run theses commands in the `myvenv` python virtual environment to verify you can use Nornir
+```
+$ python
+Python 3.6.8 (default, Oct  9 2019, 14:04:01)
+[GCC 5.4.0 20160609] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 
+>>> from nornir import InitNornir
+>>> exit() 
+```
