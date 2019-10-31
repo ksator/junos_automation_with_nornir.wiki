@@ -16,4 +16,5 @@ The template to generate Junos configuration files is [config.j2](https://github
 
 The python scripts using Nornir are *.py files at the root of the repository  
 
+The files [.travis.yml](https://github.com/ksator/junos_automation_with_nornir/blob/master/.travis.yml) and [requirements.txt](https://github.com/ksator/junos_automation_with_nornir/blob/master/requirements.txt) are used by [Travis CI](https://travis-ci.org/ksator/junos_automation_with_nornir)  
 
