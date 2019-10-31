@@ -11,3 +11,4 @@ This repo has Nornir content for Junos automation.
 [Napalm integration (napalm_cli task)](Napalm-integration-(napalm_cli-task))  
 [Napalm integration (napalm_configure task)](Napalm-integration-(napalm_configure-task))  
 [Napalm integration (napalm_get task)](Napalm-integration-(napalm_get-task))  
+[How to handle connections](how-to-handle-connections)  
